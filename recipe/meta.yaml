@@ -50,10 +50,10 @@ requirements:
   run:
     - astropy-base
     - bilby
-    - bilby_pipe
-    - configargparse
+    - bilby_pipe >=1.10.1
+    - configargparse <1.10
     - corner
-    - glasflow
+    - glasflow >=0.5.0
     - gwpy
     - h5py
     - matplotlib-base
